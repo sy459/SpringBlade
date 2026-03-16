@@ -1,0 +1,18 @@
+#服务器端口
+server:
+  port: 9103
+
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.dev.url}
+    username: ${blade.datasource.dev.username}
+    password: ${blade.datasource.dev.password}
+
+
+# application.yml 添加
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  # 关键配置：禁用Spring的组件扫描
+  scan:
+    exclude-packages: org.springblade.merchant.mapper
